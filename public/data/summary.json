@@ -1,9 +1,9 @@
 {
   "assemblyPointsCount": 27331,
-  "facilitiesCount": 26450,
+  "facilitiesCount": 26458,
   "hospitalsCount": 951,
-  "pharmaciesCount": 25452,
-  "bloodCentersCount": 47,
+  "pharmaciesCount": 25459,
+  "bloodCentersCount": 48,
   "provinces": [
     "Adana",
     "Adıyaman",
@@ -80,5 +80,5 @@
     "pharmacies": "© OpenStreetMap katkıcıları (ODbL). Nöbet bilgisi içermez.",
     "bloodCenters": "© OpenStreetMap katkıcıları (ODbL), healthcare=blood_donation."
   },
-  "updatedAt": "2026-12-09T01:28:30.471Z"
+  "updatedAt": "2026-12-10T05:56:35.209Z"
 }
